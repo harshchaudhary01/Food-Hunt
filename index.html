@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Nearby Food — Discover great food near you</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<video autoplay loop muted src="./bg.webm"></video>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>🍔 Nearby Food</h1>
+    <p>Find the best restaurants, cafés & bakeries near you</p>
+
+    <div class="controls">
+      <button id="locateBtn" class="btn primary">Use my location</button>
+      <input id="searchInput" placeholder="Search a city or area" />
+      <button id="searchBtn" class="btn">Search</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="map-section">
+    <div id="map"></div>
+  </section>
+
+  <aside class="places-section">
+    <div id="status" class="status">
+      Click “Use my location” to discover food nearby 🍕
+    </div>
+    <div id="places" class="places-grid"></div>
+  </aside>
+</main>
+
+<footer class="footer">
+  Made with ❤️ by Harsh!
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
